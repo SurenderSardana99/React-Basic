@@ -1,0 +1,2 @@
+E:\Surender\Research\frontEnd\React\reactproject1\obj\Debug\reactproject1.esproj.SuggestedBindingRedirects.cache
+E:\Surender\Research\frontEnd\React\reactproject1\obj\Debug\reactproject1.esproj.CoreCompileInputs.cache
